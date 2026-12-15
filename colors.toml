@@ -2,19 +2,19 @@ mode = "dark"
 
 accent = "#f2cf55"
 hyprland_inactive_border = "rgba(46557fcc)"
-selection = "#263457"
-muted = "#7380a2"
+selection = "#262c57"
+muted = "#7378a2"
 
 splash_accent = "#f2cf55"
 splash_foreground = "#d5dbea"
 
-background = "#131c33"
-dark_background = "#0f1729"
-darker_background = "#0b111f"
-lighter_background = "#1b2643"
+background = "#131733"
+dark_background = "#0f1229"
+darker_background = "#0b0d1f"
+lighter_background = "#1b2043"
 
 foreground = "#d5dbea"
-dark_foreground = "#8c99b8"
+dark_foreground = "#8c91b8"
 light_foreground = "#e2e7f2"
 bright_foreground = "#eef1f8"
 
