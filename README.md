@@ -23,7 +23,7 @@ To update the theme, run step 2 again. The wallpaper stays, because it is outsid
 ## Theme contents
 
 - `colors.toml`: the palette. Omarchy generates the colors for the terminal, the bar, the window borders, and other apps from it.
-- `chromium.theme`: the Chrome, Chromium, and Brave color, `#1c1e34`.
+- `chromium.theme`: the Chrome, Chromium, and Brave color.
 
 ## Credits
 
