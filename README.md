@@ -28,3 +28,7 @@ To update the theme, run step 2 again. The wallpaper stays, because it is outsid
 ## Credits
 
 The wallpaper is © 2026 Pokémon and is not in this repository. You download it from the [Pokémon Night Out page](https://30.pokemon.com/en-us/night-out/) for your own use. Pokémon and Pikachu are trademarks of Nintendo, Creatures Inc., and GAME FREAK inc. This theme is a personal project with no affiliation.
+
+## License
+
+The theme files are under the [MIT License](LICENSE). The license does not cover the wallpaper or the Pokémon trademarks.
